@@ -1,0 +1,30 @@
+/* Harbor Kick — page chrome around the canvas. The game itself draws everything. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c1020; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8ecf7;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #20242e;
+  cursor: crosshair;
+}
+.hint {
+  margin: 10px 4px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #9fb2d8;
+}
